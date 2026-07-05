@@ -20,7 +20,7 @@
 ```bash
 composer require lisennk/laravel-slack-events-api
 ```
-**2)** If you're using Laravel version 5.5 or higher, the SlackEventsServiceProvider will be automatically discovered. Get started fast!
+**2)** If you're using Laravel version 5.5 or higher (including Laravel 13), the SlackEventsServiceProvider will be automatically discovered. Get started fast!
 
 **3)** If you're using a version of Laravel lower than 5.5, you'll still have to register the service provider manually. Open `config/app.php` and add `\Lisennk\LaravelSlackEvents\SlackEventsServiceProvider::class` to the `providers[]` array.
 
